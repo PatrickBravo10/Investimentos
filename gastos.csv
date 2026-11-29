@@ -445,15 +445,15 @@ Faculdade Patrick,Educação,Variável,Despesa,2027.0,Março,250.0,⏳ Pendente,
 Cartão de credito Carine,Cartão de crédito,Variável,Despesa,2027.0,Março,200.0,⏳ Pendente,True
 Salário mensal,salário,Fixo,Receita,2026.0,Dezembro,6200.0,✅ Pago,True
 2º parcela - 13º Salário,salário,Variável,Receita,2026.0,Dezembro,2200.0,⏳ Pendente,True
-Conta de Luz,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,250.0,✅ Pago,True
-Conta de gás,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,387.0,✅ Pago,True
-Conta de água,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,50.0,✅ Pago,True
-Condominio,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,270.0,✅ Pago,True
-Internet,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,72.0,✅ Pago,True
+Conta de Luz,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,250.0,⏳ Pendente,True
+Conta de gás,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,387.0,⏳ Pendente,True
+Conta de água,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,50.0,⏳ Pendente,True
+Condominio,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,270.0,⏳ Pendente,True
+Internet,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,72.0,⏳ Pendente,True
 Financ. Caixa,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,470.0,⏳ Pendente,True
-Cartão de crédito Carine,Cartão de crédito,Variável,Despesa,2026.0,Dezembro,1009.18,✅ Pago,True
-Faculdade Patrick,Educação,Variável,Despesa,2026.0,Dezembro,250.0,✅ Pago,True
-Aluguel + Condo - Manai SP,Aluguel,Fixo,Despesa,2026.0,Dezembro,3800.0,✅ Pago,True
-Custos AirbNB + Carro alugado,Obra casa,Variável,Despesa,2026.0,Dezembro,723.05,✅ Pago,True
+Cartão de crédito Carine,Cartão de crédito,Variável,Despesa,2026.0,Dezembro,1009.18,⏳ Pendente,True
+Faculdade Patrick,Educação,Variável,Despesa,2026.0,Dezembro,250.0,⏳ Pendente,True
+Aluguel + Condo - Manai SP,Aluguel,Fixo,Despesa,2026.0,Dezembro,3800.0,⏳ Pendente,True
+Custos AirbNB + Carro alugado,Obra casa,Variável,Despesa,2026.0,Dezembro,723.05,⏳ Pendente,True
 Emprestimo desafogar (RICO),Cartão de crédito,Variável,Despesa,2026.0,Dezembro,1000.0,⏳ Pendente,
 Adiant 13º salário (salvador),Contas domésticas,Variável,Receita,2026.0,Dezembro,738.0,✅ Pago,
