@@ -447,7 +447,7 @@ Salário mensal,salário,Fixo,Receita,2026.0,Dezembro,6200.0,✅ Pago,True
 2º parcela - 13º Salário,salário,Variável,Receita,2026.0,Dezembro,2200.0,⏳ Pendente,True
 Conta de Luz,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,250.0,⏳ Pendente,True
 Conta de gás,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,387.0,⏳ Pendente,True
-Conta de água,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,50.0,⏳ Pendente,True
+Conta de água,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,52.89,✅ Pago,True
 Condominio,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,270.0,⏳ Pendente,True
 Internet,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,72.0,⏳ Pendente,True
 Financ. Caixa,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,470.0,✅ Pago,True
