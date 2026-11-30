@@ -445,7 +445,7 @@ Faculdade Patrick,Educação,Variável,Despesa,2027.0,Março,250.0,⏳ Pendente,
 Cartão de credito Carine,Cartão de crédito,Variável,Despesa,2027.0,Março,200.0,⏳ Pendente,True
 Salário mensal,salário,Fixo,Receita,2026.0,Dezembro,6200.0,✅ Pago,True
 2º parcela - 13º Salário,salário,Variável,Receita,2026.0,Dezembro,2200.0,⏳ Pendente,True
-Conta de Luz,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,250.0,⏳ Pendente,True
+Conta de Luz,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,250.0,✅ Pago,True
 Conta de gás,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,322.87,✅ Pago,True
 Conta de água,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,52.89,✅ Pago,True
 Condominio,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,270.0,✅ Pago,True
