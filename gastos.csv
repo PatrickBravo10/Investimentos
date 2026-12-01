@@ -450,10 +450,10 @@ Conta de gás,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,322.87,✅ Pago,Tr
 Conta de água,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,52.89,✅ Pago,True
 Condominio,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,270.0,✅ Pago,True
 Internet,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,72.0,✅ Pago,True
-Financ. Caixa,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,470.0,✅ Pago,True
+Financ. Caixa,Contas domésticas,Fixo,Despesa,2026.0,Dezembro,470.0,⏳ Pendente,True
 Cartão de crédito Carine,Cartão de crédito,Variável,Despesa,2026.0,Dezembro,1009.18,✅ Pago,True
 Faculdade Patrick,Educação,Variável,Despesa,2026.0,Dezembro,244.51,✅ Pago,True
 Aluguel + Condo - Manai SP,Aluguel,Fixo,Despesa,2026.0,Dezembro,3800.0,✅ Pago,True
-Custos AirbNB + Carro alugado,Obra casa,Variável,Despesa,2026.0,Dezembro,723.05,⏳ Pendente,True
+Custos AirbNB + Carro alugado,Obra casa,Variável,Despesa,2026.0,Dezembro,723.05,✅ Pago,True
 Emprestimo desafogar (RICO),Cartão de crédito,Variável,Despesa,2026.0,Dezembro,1000.0,⏳ Pendente,
 Adiant 13º salário (salvador),Contas domésticas,Variável,Receita,2026.0,Dezembro,738.0,✅ Pago,
