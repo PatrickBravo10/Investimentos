@@ -447,7 +447,7 @@ Custos AirbNB + Carro alugado,Obra casa,Variável,Despesa,2026.0,Dezembro,723.05
 Emprestimo desafogar (RICO),Cartão de crédito,Variável,Despesa,2026.0,Dezembro,500.0,✅ Pago,
 DIF Adiant 13º salário (salvador),Contas domésticas,Variável,Receita,2026.0,Dezembro,738.0,✅ Pago,
 Salário mensal,salário,Fixo,Receita,2027.0,Janeiro,6200.0,✅ Pago,True
-Conta de Luz,Contas domésticas,Fixo,Despesa,2027.0,Janeiro,240.0,⏳ Pendente,True
+Conta de Luz,Contas domésticas,Fixo,Despesa,2027.0,Janeiro,240.0,✅ Pago,True
 Conta de gás,Contas domésticas,Fixo,Despesa,2027.0,Janeiro,157.05,✅ Pago,True
 Conta de água,Contas domésticas,Fixo,Despesa,2027.0,Janeiro,51.26,✅ Pago,True
 Condominio,Contas domésticas,Fixo,Despesa,2027.0,Janeiro,307.36,✅ Pago,True
